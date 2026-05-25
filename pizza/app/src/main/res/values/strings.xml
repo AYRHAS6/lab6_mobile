@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Pizza</string>
+    <string name="ingredients_label">Ingrédients :</string>
+    <string name="description_label">Description :</string>
+    <string name="steps_label">Étapes :</string>
+    <string name="pizza_not_found">Pizza introuvable !</string>
+    <string name="pizza_meta_format">%1$s • %2$.2f €</string>
+</resources>
